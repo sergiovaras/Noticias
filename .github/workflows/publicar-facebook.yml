@@ -44,3 +44,5 @@ jobs:
             -d "message=$MSG" \
             -d "link=$URL" \
             -d "access_token=${{ secrets.FB_PAGE_TOKEN }}"
+
+            
