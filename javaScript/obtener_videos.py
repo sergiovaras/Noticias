@@ -5,14 +5,12 @@ from datetime import datetime
 
 # Diccionario de canales de noticias en YouTube y su Channel ID
 CANALES = {
-    "DW Español": "UCT4Jg8h03dD0iN3Pb5L0PMA",
-    "BBC News Mundo": "UC_12345_REEMPLAZAR", # Puedes agregar los IDs que prefieras
-    "Euronews Español": "UCyoGb3SMlTlGMJSZyhQM-vw",
      "TN - Todo Noticias": "UCj6PcyLvpnIRT_2W_mwa9Aw",
-    "Canal 26": "UCrpMfcQNog595v5gAS-oUsQ",
-    "Crónica TV": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
-    "CNN en Español": "UC_lEiu6917IJz03TnntWUaQ",
-    
+     "Canal RCN Noticias": "UCnr6pbeXJmkNQJ9PSYle7QQ",
+     "Crónica TV": "UCT7KFGv6s2a-rh2Jq8ZdM1g",
+     "CNN en Español": "UC_lEiu6917IJz03TnntWUaQ",
+     "Canal Caracol Noticias": "UC2Xq2PK-got3Rtz9ZJ32hLQ",
+     "TELEFE Noticias":"UChxGASjdNEYHhVKpl667Huw",
 }
 
 NS = {

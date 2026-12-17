@@ -34,11 +34,12 @@
                 <span></span>
             </label>
             <ul class="nav-links">
-                <li><a href="#" class="nav-link" data-category="world">Inicio</a></li>
-                <li><a href="#" class="nav-link" data-category="politics">Política</a></li>
-                <li><a href="#" class="nav-link" data-category="business">Economía</a></li>
-                <li><a href="#" class="nav-link" data-category="sports">Deportes</a></li>
-                <li><a href="#" class="nav-link" data-category="technology">Tecnología</a></li>
+                <li><a href="index.html" class="nav-link" data-category="world">Portal</a></li>
+                <li><a href="politics.html" class="nav-link" data-category="politics">Política</a></li>
+                <li><a href="business.html" class="nav-link" data-category="business">Economía</a></li>
+                <li><a href="sports.html" class="nav-link" data-category="sports">Deportes</a></li>
+                <li><a href="technology.html" class="nav-link" data-category="technology">Tecnología</a></li>
+                
             </ul>
         </nav>
         <div class="header-content">
@@ -49,6 +50,7 @@
     </header>
     <section id="seccion-videos" style="max-width: 1100px; margin: 2rem auto; padding: 0 1rem;">
         <h2>Mundo Al Día TV</h2>
+        <a href="./videos.html" class="btn-volver">← Ver mas videos</a>
         <div id="grid-videos" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
     <!-- Los videos se cargarán aquí automáticamente -->
         </div>
@@ -62,7 +64,7 @@
                 const contenedor = document.getElementById('grid-videos');
 
       // Mostrar los primeros 6 videos
-                videos.slice(0, 6).forEach(video => {
+                videos.slice(0, 3).forEach(video => {
                     const tarjeta = document.createElement('article');
                     tarjeta.style.cssText = 'border: 1px solid #ddd; border-radius: 8px; overflow: hidden; background: #fff;';
 
